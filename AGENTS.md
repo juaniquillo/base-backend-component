@@ -1,6 +1,6 @@
 # AGENTS.md
 
-- **PHP Version**: `^8.3` (PHP 8.3+ required).
+- **PHP Version**: `^8.4` (PHP 8.4+ required).
 - **Testing**: Run `composer test` (PHPUnit; no Testbench).
 - **Coverage**: 100% statement coverage is required. Run `composer test` then `composer run coverage:check` (parses `build/logs/clover.xml`). Only filesystem-error branches may be excluded, always with an explicit `@codeCoverageIgnoreStart`/`End` reason.
 - **Static Analysis**: Run `composer analyse` (PHPStan, level 9).

@@ -13,7 +13,7 @@ implement that part in your own package.
 composer require juaniquillo/base-backend-component
 ```
 
-Requires PHP `^8.3`.
+Requires PHP `^8.4`.
 
 ## Use
 

@@ -23,7 +23,7 @@ trait DeserializesComponents
      */
     public static function fromArray(array $componentArray): BackendComponent|CompoundComponent
     {
-        return (new self())->resolveComponent($componentArray);
+        return new self()->resolveComponent($componentArray);
     }
 
     /**
