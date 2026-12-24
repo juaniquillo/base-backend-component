@@ -187,7 +187,7 @@ final readonly class FileCache implements CacheInterface
         }
 
         if ($ttl instanceof \DateInterval) {
-            return (new \DateTimeImmutable())->add($ttl)->getTimestamp();
+            return new \DateTimeImmutable()->add($ttl)->getTimestamp();
         }
 
         return time() + $ttl;

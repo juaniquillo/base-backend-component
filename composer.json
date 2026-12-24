@@ -17,7 +17,7 @@
         }
     ],
     "require": {
-        "php": "^8.3",
+        "php": "^8.4",
         "psr/simple-cache": "^3.0"
     },
     "require-dev": {
