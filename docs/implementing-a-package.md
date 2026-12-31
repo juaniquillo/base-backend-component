@@ -41,6 +41,7 @@ Implement only what your component actually does.
 | `SettingsComponent` | scalar settings map |
 | `ThemeComponent` | theme selection and compilation |
 | `PropsComponent` | rich, non-scalar props (arrays, objects, ...) |
+| `SlotsComponent` | named slots beside the default slot (runtime-only, never serialized) |
 | `AttributeBag` | the shape passed to your renderer |
 
 Skip `CompoundComponent` unless you really provide every concern in it. A
@@ -55,6 +56,7 @@ component that only holds content needs `BackendComponent` plus
 | `HasContent` | `setContent()`, `setContents()`, `prependContent()`, `unsetContent()`, `getContents()`, `processContent()` | nothing |
 | `HasSettings` | `setSetting()`, `setSettings()`, `getSetting()`, `getSettings()`, `unsetSetting()` | nothing |
 | `HasProps` | `setProp()`, `setProps()`, `getProp()`, `getProps()` | nothing |
+| `HasSlots` | `setSlot()`, `setSlots()`, `getSlot()`, `getSlots()`, `hasSlot()`, `addToSlot()` | nothing |
 | `HasPath` | `getName()`, `getPath()`, `getPathOnly()`, `setPath()` | a `$name` property |
 | `IsThemeable` | `setTheme()`, `setThemes()`, `getTheme()`, `setThemeManager()`, `compileTheme()` | a `ThemeManager` |
 | `MergesAttributeClasses` | folds compiled theme classes into the `class` attribute | nothing (stateless) |
