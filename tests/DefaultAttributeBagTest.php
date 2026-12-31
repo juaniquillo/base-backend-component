@@ -43,6 +43,32 @@ final class DefaultAttributeBagTest extends TestCase
         $this->assertSame(['page' => 2], $bag->getProps());
     }
 
+    public function testGetSlots(): void
+    {
+        $bag = new DefaultAttributeBag(attributes: [], slots: ['trigger' => 'Open']);
+
+        $this->assertSame(['trigger' => 'Open'], $bag->getSlots());
+    }
+
+    public function testGetSlotsDefaultsToEmpty(): void
+    {
+        $bag = new DefaultAttributeBag(attributes: []);
+
+        $this->assertSame([], $bag->getSlots());
+    }
+
+    public function testSlotsStayOutOfAttributesAndProps(): void
+    {
+        $bag = new DefaultAttributeBag(
+            attributes: ['id' => 'save'],
+            props: ['page' => 2],
+            slots: ['trigger' => 'Open'],
+        );
+
+        $this->assertSame(['id' => 'save', 'page' => 2], $bag->getAttributesAndProps());
+        $this->assertSame(['id' => 'save'], $bag->getAttributes());
+    }
+
     public function testGetAttributesAndProps(): void
     {
         $bag = new DefaultAttributeBag(

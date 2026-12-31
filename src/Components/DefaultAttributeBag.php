@@ -28,6 +28,8 @@ final readonly class DefaultAttributeBag implements AttributeBag
         public array $settings = [],
         /** @var array<string, mixed> $props */
         public array $props = [],
+        /** @var array<string, mixed> $slots */
+        public array $slots = [],
     ) {
     }
 
@@ -47,5 +49,16 @@ final readonly class DefaultAttributeBag implements AttributeBag
     public function getAttributesAndProps(): array
     {
         return array_merge($this->getAttributes(), $this->props);
+    }
+
+    /**
+     * Slots travel beside attributes and props, never merged into them:
+     * slot names are not HTML attributes.
+     *
+     * @return array<string, mixed>
+     */
+    public function getSlots(): array
+    {
+        return $this->slots;
     }
 }
